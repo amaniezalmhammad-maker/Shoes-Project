@@ -1,0 +1,20 @@
+{
+  "name": "example/shoes-store",
+  "description": "Shoes e-commerce Laravel app skeleton with Filament resources",
+  "type": "project",
+  "require": {
+    "php": "^8.1",
+    "laravel/framework": "^11.0 || ^10.0",
+    "filament/filament": "^2.17"
+  },
+  "autoload": {
+    "psr-4": {
+      "App\\": "app/"
+    }
+  },
+  "scripts": {
+    "post-root-package-install": [
+      "@php -r \"file_exists('.env') || copy('.env.example', '.env');\""
+    ]
+  }
+}
